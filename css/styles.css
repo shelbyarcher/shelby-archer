@@ -230,6 +230,7 @@ a:hover { text-decoration: underline; }
 .teaser h3 { margin: 0 0 0.4rem; font-size: 1.15rem; }
 .teaser .btn { white-space: nowrap; }
 .card .price { margin-top: 0.9rem; }
+.card p.price { color: var(--text); font-size: 1.25rem; }
 @media (max-width: 420px) {
   .nav-links { font-size: 0.72rem; gap: 0.25rem; }
 }
